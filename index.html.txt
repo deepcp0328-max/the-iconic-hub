@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Iconic Hub | Luxury Perfumes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR + HERO -->
+  <header class="hero" id="home">
+    <nav class="nav">
+      <div class="nav-left">
+        <img src="logo.png" alt="The Iconic Hub logo" class="logo" />
+        <span class="brand-name">The Iconic Hub</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Iconic Fragrances for Every Story</h1>
+      <p>
+        The Iconic Hub curates long-lasting luxury perfumes for men, women and
+        unisex fragrance lovers. Subtle, bold, or in-between – discover a
+        signature scent that stays with you.
+      </p>
+      <div class="hero-actions">
+        <a
+          href="https://wa.me/919326689185?text=Hi%20The%20Iconic%20Hub%2C%20I%20want%20to%20order%20a%20perfume."
+          class="btn primary"
+          target="_blank"
+          rel="noopener"
+        >
+          Order Now on WhatsApp
+        </a>
+        <a href="#products" class="btn ghost">View Collections</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="section-header">
+      <h2>About Us</h2>
+      <p>Crafting moods, memories and moments in every spray.</p>
+    </div>
+    <div class="about-content">
+      <p>
+        At <strong>The Iconic Hub</strong>, we believe a perfume is more than just
+        a fragrance – it is an identity. We focus on premium blends with rich
+        projection and impressive longevity, designed for the Indian climate and
+        lifestyle.
+      </p>
+      <p>
+        From daily-wear freshness to deep, intense evening fragrances, each
+        bottle is curated to feel luxurious yet approachable. Our collections
+        cover Male, Female and Unisex profiles so everyone finds their perfect
+        match.
+      </p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section products">
+    <div class="section-header">
+      <h2>Our Collections</h2>
+      <p>Explore category-wise fragrances from The Iconic Hub.</p>
+    </div>
+
+    <div class="product-grid">
+      <article class="product-card">
+        <h3>Male Collection</h3>
+        <p>
+          Bold, confident and long-lasting fragrances with woody, spicy and
+          fresh notes – perfect for office, parties and everyday wear.
+        </p>
+        <ul>
+          <li>Strong projection & masculine profile</li>
+          <li>Ideal for daily and evening use</li>
+          <li>Curated for long-lasting performance</li>
+        </ul>
+        <a
+          href="https://wa.me/919326689185?text=Hi%20The%20Iconic%20Hub%2C%20send%20me%20your%20Male%20Collection%20catalogue."
+          class="btn small"
+          target="_blank"
+          rel="noopener"
+        >
+          Get Male Collection
+        </a>
+      </article>
+
+      <article class="product-card">
+        <h3>Female Collection</h3>
+        <p>
+          Elegant, graceful and modern scents with floral, fruity and gourmand
+          touches for every mood – from brunch to date night.
+        </p>
+        <ul>
+          <li>Soft yet noticeable presence</li>
+          <li>Premium blends with chic character</li>
+          <li>Perfect for gifting & self-use</li>
+        </ul>
+        <a
+          href="https://wa.me/919326689185?text=Hi%20The%20Iconic%20Hub%2C%20send%20me%20your%20Female%20Collection%20catalogue."
+          class="btn small"
+          target="_blank"
+          rel="noopener"
+        >
+          Get Female Collection
+        </a>
+      </article>
+
+      <article class="product-card">
+        <h3>Unisex Collection</h3>
+        <p>
+          Versatile, modern fragrances designed to suit every personality –
+          perfect for those who love sharing their signature scent.
+        </p>
+        <ul>
+          <li>Balanced profiles for all genders</li>
+          <li>Office-friendly & occasion-ready</li>
+          <li>Great option for couple perfumes</li>
+        </ul>
+        <a
+          href="https://wa.me/919326689185?text=Hi%20The%20Iconic%20Hub%2C%20send%20me%20your%20Unisex%20Collection%20catalogue."
+          class="btn small"
+          target="_blank"
+          rel="noopener"
+        >
+          Get Unisex Collection
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="section-header">
+      <h2>Contact</h2>
+      <p>Reach out for orders, bulk deals or collaboration inquiries.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-details">
+        <h3>Get in Touch</h3>
+        <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919326689185">+91 93266 89185</a></p>
+        <p><strong>Brand:</strong> The Iconic Hub</p>
+        <p>
+          For catalogues, bulk orders or reseller queries, message us directly
+          on WhatsApp.
+        </p>
+        <a
+          href="https://wa.me/919326689185?text=Hi%20The%20Iconic%20Hub%2C%20I%27m%20interested%20in%20your%20perfumes."
+          class="btn primary"
+          target="_blank"
+          rel="noopener"
+        >
+          Chat on WhatsApp
+        </a>
+      </div>
+
+      <form class="contact-form">
+        <h3>Quick Inquiry (Demo Only)</h3>
+        <p>
+          This is a sample form layout. On a real setup, this can be connected
+          to email or Google Forms.
+        </p>
+        <input type="text" placeholder="Your Name" required />
+        <input type="text" placeholder="City" />
+        <input type="tel" placeholder="Phone / WhatsApp Number" />
+        <textarea rows="4" placeholder="Your message or perfume requirement"></textarea>
+        <button type="button" class="btn ghost">
+          Send via WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© <span id="year"></span> The Iconic Hub. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Dynamic year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
